@@ -1,0 +1,149 @@
+<svg viewBox="0 0 1300 780" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1300" height="780" fill="#fafafa"/>
+<g transform="translate(20,20)">
+<text x="0" y="12" font-size="11" font-weight="bold" fill="#222">1. Home</text>
+<g transform="translate(0,20)"><rect x="0" y="0" width="220" height="320" fill="#fff" stroke="#333" stroke-width="1.5"/>
+    <rect x="0" y="0" width="220" height="20" fill="none" stroke="#333"/>
+    <text x="6" y="14" font-size="8" fill="#333">StudentHub</text>
+    <line x1="99" y1="0" x2="99" y2="20" stroke="#bbb"/>
+    <text x="103" y="14" font-size="6" fill="#888">Home Courses Notices Profile</text>
+    <rect x="12" y="30" width="196" height="55" fill="none" stroke="#999" stroke-dasharray="3"/>
+    <text x="18" y="50" font-size="8" fill="#666">Welcome to StudentHub</text>
+    <rect x="18" y="60" width="40" height="14" fill="none" stroke="#333"/>
+    <text x="24" y="70" font-size="6">Login</text>
+    <rect x="64" y="60" width="52" height="14" fill="none" stroke="#333"/>
+    <text x="70" y="70" font-size="6">Register</text>
+    <rect x="12" y="95" width="61" height="50" fill="none" stroke="#999"/>
+    <rect x="79" y="95" width="61" height="50" fill="none" stroke="#999"/>
+    <rect x="147" y="95" width="61" height="50" fill="none" stroke="#999"/>
+    <text x="16" y="123" font-size="6" fill="#999">Attend.</text>
+    <text x="85" y="123" font-size="6" fill="#999">Assign.</text>
+    <text x="153" y="123" font-size="6" fill="#999">Notices</text>
+    <rect x="12" y="155" width="196" height="130" fill="none" stroke="#ccc"/>
+    <text x="18" y="170" font-size="6" fill="#bbb">hero image placeholder</text>
+    
+    <line x1="0" y1="304" x2="220" y2="304" stroke="#bbb"/>
+    <text x="96" y="315" font-size="6" fill="#999">footer</text></g>
+</g>
+<g transform="translate(280,20)">
+<text x="0" y="12" font-size="11" font-weight="bold" fill="#222">2. Login</text>
+<g transform="translate(0,20)"><rect x="0" y="0" width="220" height="320" fill="#fff" stroke="#333" stroke-width="1.5"/>
+    <rect x="0" y="0" width="220" height="20" fill="none" stroke="#333"/>
+    <text x="6" y="14" font-size="8" fill="#333">StudentHub</text>
+    <line x1="99" y1="0" x2="99" y2="20" stroke="#bbb"/>
+    <text x="103" y="14" font-size="6" fill="#888">Home Courses Notices Profile</text>
+    <rect x="30" y="40" width="160" height="220" fill="none" stroke="#333"/>
+    <text x="40" y="58" font-size="8" font-weight="bold">Login as</text>
+    <rect x="40" y="65" width="42" height="16" fill="none" stroke="#333"/><text x="46" y="76" font-size="6">Student</text>
+    <rect x="86" y="65" width="42" height="16" fill="none" stroke="#333"/><text x="92" y="76" font-size="6">Faculty</text>
+    <rect x="132" y="65" width="42" height="16" fill="none" stroke="#333"/><text x="140" y="76" font-size="6">Admin</text>
+    <rect x="40" y="95" width="140" height="14" fill="none" stroke="#999"/><text x="44" y="105" font-size="6" fill="#999">email</text>
+    <rect x="40" y="118" width="140" height="14" fill="none" stroke="#999"/><text x="44" y="128" font-size="6" fill="#999">password</text>
+    <rect x="40" y="145" width="70" height="18" fill="none" stroke="#333"/><text x="55" y="157" font-size="7">Sign in</text>
+    <text x="40" y="185" font-size="6" fill="#666">No account? Register &#8594;</text>
+    
+    <line x1="0" y1="304" x2="220" y2="304" stroke="#bbb"/>
+    <text x="96" y="315" font-size="6" fill="#999">footer</text></g>
+</g>
+<g transform="translate(540,20)">
+<text x="0" y="12" font-size="11" font-weight="bold" fill="#222">3. Register</text>
+<g transform="translate(0,20)"><rect x="0" y="0" width="220" height="320" fill="#fff" stroke="#333" stroke-width="1.5"/>
+    <rect x="0" y="0" width="220" height="20" fill="none" stroke="#333"/>
+    <text x="6" y="14" font-size="8" fill="#333">StudentHub</text>
+    <line x1="99" y1="0" x2="99" y2="20" stroke="#bbb"/>
+    <text x="103" y="14" font-size="6" fill="#888">Home Courses Notices Profile</text><rect x="20" y="40" width="180" height="16" fill="none" stroke="#999"/><text x="24" y="51" font-size="6" fill="#999">Full name</text><rect x="20" y="64" width="180" height="16" fill="none" stroke="#999"/><text x="24" y="75" font-size="6" fill="#999">Email</text><rect x="20" y="88" width="180" height="16" fill="none" stroke="#999"/><text x="24" y="99" font-size="6" fill="#999">Role (student/faculty)</text><rect x="20" y="112" width="180" height="16" fill="none" stroke="#999"/><text x="24" y="123" font-size="6" fill="#999">Password</text><rect x="20" y="136" width="180" height="16" fill="none" stroke="#999"/><text x="24" y="147" font-size="6" fill="#999">Confirm password</text><rect x="20" y="166" width="70" height="18" fill="none" stroke="#333"/><text x="35" y="178" font-size="7">Register</text>
+    <line x1="0" y1="304" x2="220" y2="304" stroke="#bbb"/>
+    <text x="96" y="315" font-size="6" fill="#999">footer</text></g>
+</g>
+<g transform="translate(800,20)">
+<text x="0" y="12" font-size="11" font-weight="bold" fill="#222">4. Student Dashboard</text>
+<g transform="translate(0,20)"><rect x="0" y="0" width="220" height="320" fill="#fff" stroke="#333" stroke-width="1.5"/>
+    <rect x="0" y="0" width="220" height="20" fill="none" stroke="#333"/>
+    <text x="6" y="14" font-size="8" fill="#333">StudentHub</text>
+    <line x1="99" y1="0" x2="99" y2="20" stroke="#bbb"/>
+    <text x="103" y="14" font-size="6" fill="#888">Home Courses Notices Profile</text><text x="12" y="34" font-size="8" font-weight="bold">Welcome, [Name]</text><rect x="12" y="42" width="61" height="38" fill="none" stroke="#999"/><text x="16" y="64" font-size="6" fill="#999">Attendance</text><rect x="79" y="42" width="61" height="38" fill="none" stroke="#999"/><text x="83" y="64" font-size="6" fill="#999">Assignments</text><rect x="147" y="42" width="61" height="38" fill="none" stroke="#999"/><text x="151" y="64" font-size="6" fill="#999">Results</text><rect x="12" y="88" width="61" height="38" fill="none" stroke="#999"/><text x="16" y="110" font-size="6" fill="#999">Timetable</text><rect x="79" y="88" width="61" height="38" fill="none" stroke="#999"/><text x="83" y="110" font-size="6" fill="#999">Notices</text><rect x="147" y="88" width="61" height="38" fill="none" stroke="#999"/><text x="151" y="110" font-size="6" fill="#999">Profile</text><rect x="12" y="144" width="196" height="146" fill="none" stroke="#333"/><text x="18" y="158" font-size="7" font-weight="bold">Recent Notices</text><line x1="18" y1="166" x2="202" y2="166" stroke="#ddd"/><line x1="18" y1="182" x2="202" y2="182" stroke="#ddd"/><line x1="18" y1="198" x2="202" y2="198" stroke="#ddd"/>
+    <line x1="0" y1="304" x2="220" y2="304" stroke="#bbb"/>
+    <text x="96" y="315" font-size="6" fill="#999">footer</text></g>
+</g>
+<g transform="translate(1060,20)">
+<text x="0" y="12" font-size="11" font-weight="bold" fill="#222">5. Faculty Dashboard</text>
+<g transform="translate(0,20)"><rect x="0" y="0" width="220" height="320" fill="#fff" stroke="#333" stroke-width="1.5"/>
+    <rect x="0" y="0" width="220" height="20" fill="none" stroke="#333"/>
+    <text x="6" y="14" font-size="8" fill="#333">StudentHub</text>
+    <line x1="99" y1="0" x2="99" y2="20" stroke="#bbb"/>
+    <text x="103" y="14" font-size="6" fill="#888">Home Courses Notices Profile</text><text x="12" y="34" font-size="8" font-weight="bold">Welcome, [Name]</text><rect x="12" y="42" width="61" height="38" fill="none" stroke="#999"/><text x="16" y="64" font-size="6" fill="#999">Mark Attend.</text><rect x="79" y="42" width="61" height="38" fill="none" stroke="#999"/><text x="83" y="64" font-size="6" fill="#999">Post Assign.</text><rect x="147" y="42" width="61" height="38" fill="none" stroke="#999"/><text x="151" y="64" font-size="6" fill="#999">Timetable</text><rect x="12" y="88" width="61" height="38" fill="none" stroke="#999"/><text x="16" y="110" font-size="6" fill="#999">Notices</text><rect x="79" y="88" width="61" height="38" fill="none" stroke="#999"/><text x="83" y="110" font-size="6" fill="#999">Profile</text><rect x="12" y="144" width="196" height="146" fill="none" stroke="#333"/><text x="18" y="158" font-size="7" font-weight="bold">Recent Notices</text><line x1="18" y1="166" x2="202" y2="166" stroke="#ddd"/><line x1="18" y1="182" x2="202" y2="182" stroke="#ddd"/><line x1="18" y1="198" x2="202" y2="198" stroke="#ddd"/>
+    <line x1="0" y1="304" x2="220" y2="304" stroke="#bbb"/>
+    <text x="96" y="315" font-size="6" fill="#999">footer</text></g>
+</g>
+<g transform="translate(20,420)">
+<text x="0" y="12" font-size="11" font-weight="bold" fill="#222">6. Admin Dashboard</text>
+<g transform="translate(0,20)"><rect x="0" y="0" width="220" height="320" fill="#fff" stroke="#333" stroke-width="1.5"/>
+    <rect x="0" y="0" width="220" height="20" fill="none" stroke="#333"/>
+    <text x="6" y="14" font-size="8" fill="#333">StudentHub</text>
+    <line x1="99" y1="0" x2="99" y2="20" stroke="#bbb"/>
+    <text x="103" y="14" font-size="6" fill="#888">Home Courses Notices Profile</text><text x="12" y="34" font-size="8" font-weight="bold">Welcome, [Name]</text><rect x="12" y="42" width="61" height="38" fill="none" stroke="#999"/><text x="16" y="64" font-size="6" fill="#999">Manage Users</text><rect x="79" y="42" width="61" height="38" fill="none" stroke="#999"/><text x="83" y="64" font-size="6" fill="#999">Manage Courses</text><rect x="147" y="42" width="61" height="38" fill="none" stroke="#999"/><text x="151" y="64" font-size="6" fill="#999">Notices</text><rect x="12" y="88" width="61" height="38" fill="none" stroke="#999"/><text x="16" y="110" font-size="6" fill="#999">Profile</text><rect x="12" y="144" width="196" height="146" fill="none" stroke="#333"/><text x="18" y="158" font-size="7" font-weight="bold">Recent Notices</text><line x1="18" y1="166" x2="202" y2="166" stroke="#ddd"/><line x1="18" y1="182" x2="202" y2="182" stroke="#ddd"/><line x1="18" y1="198" x2="202" y2="198" stroke="#ddd"/>
+    <line x1="0" y1="304" x2="220" y2="304" stroke="#bbb"/>
+    <text x="96" y="315" font-size="6" fill="#999">footer</text></g>
+</g>
+<g transform="translate(280,420)">
+<text x="0" y="12" font-size="11" font-weight="bold" fill="#222">7. Courses</text>
+<g transform="translate(0,20)"><rect x="0" y="0" width="220" height="320" fill="#fff" stroke="#333" stroke-width="1.5"/>
+    <rect x="0" y="0" width="220" height="20" fill="none" stroke="#333"/>
+    <text x="6" y="14" font-size="8" fill="#333">StudentHub</text>
+    <line x1="99" y1="0" x2="99" y2="20" stroke="#bbb"/>
+    <text x="103" y="14" font-size="6" fill="#888">Home Courses Notices Profile</text><rect x="14" y="32" width="192" height="40" fill="none" stroke="#999"/>
+        <text x="20" y="48" font-size="7" fill="#666">Course 1 — Title</text>
+        <text x="20" y="62" font-size="6" fill="#aaa">Faculty name · Credits</text><rect x="14" y="80" width="192" height="40" fill="none" stroke="#999"/>
+        <text x="20" y="96" font-size="7" fill="#666">Course 2 — Title</text>
+        <text x="20" y="110" font-size="6" fill="#aaa">Faculty name · Credits</text><rect x="14" y="128" width="192" height="40" fill="none" stroke="#999"/>
+        <text x="20" y="144" font-size="7" fill="#666">Course 3 — Title</text>
+        <text x="20" y="158" font-size="6" fill="#aaa">Faculty name · Credits</text><rect x="14" y="176" width="192" height="40" fill="none" stroke="#999"/>
+        <text x="20" y="192" font-size="7" fill="#666">Course 4 — Title</text>
+        <text x="20" y="206" font-size="6" fill="#aaa">Faculty name · Credits</text>
+    <line x1="0" y1="304" x2="220" y2="304" stroke="#bbb"/>
+    <text x="96" y="315" font-size="6" fill="#999">footer</text></g>
+</g>
+<g transform="translate(540,420)">
+<text x="0" y="12" font-size="11" font-weight="bold" fill="#222">8. Attendance</text>
+<g transform="translate(0,20)"><rect x="0" y="0" width="220" height="320" fill="#fff" stroke="#333" stroke-width="1.5"/>
+    <rect x="0" y="0" width="220" height="20" fill="none" stroke="#333"/>
+    <text x="6" y="14" font-size="8" fill="#333">StudentHub</text>
+    <line x1="99" y1="0" x2="99" y2="20" stroke="#bbb"/>
+    <text x="103" y="14" font-size="6" fill="#888">Home Courses Notices Profile</text><text x="14" y="34" font-size="8" font-weight="bold">Attendance — CS301</text>
+    <rect x="14" y="42" width="192" height="16" fill="#eee" stroke="#999"/>
+    <text x="20" y="53" font-size="6" fill="#666">Date | Status</text><line x1="14" y1="60" x2="206" y2="60" stroke="#ddd"/><line x1="14" y1="78" x2="206" y2="78" stroke="#ddd"/><line x1="14" y1="96" x2="206" y2="96" stroke="#ddd"/><line x1="14" y1="114" x2="206" y2="114" stroke="#ddd"/><line x1="14" y1="132" x2="206" y2="132" stroke="#ddd"/><line x1="14" y1="150" x2="206" y2="150" stroke="#ddd"/><line x1="14" y1="168" x2="206" y2="168" stroke="#ddd"/><line x1="14" y1="186" x2="206" y2="186" stroke="#ddd"/><rect x="14" y="250" width="192" height="24" fill="none" stroke="#333"/><text x="20" y="266" font-size="6" fill="#666">Overall: 92% present</text>
+    <line x1="0" y1="304" x2="220" y2="304" stroke="#bbb"/>
+    <text x="96" y="315" font-size="6" fill="#999">footer</text></g>
+</g>
+<g transform="translate(800,420)">
+<text x="0" y="12" font-size="11" font-weight="bold" fill="#222">9. Notices</text>
+<g transform="translate(0,20)"><rect x="0" y="0" width="220" height="320" fill="#fff" stroke="#333" stroke-width="1.5"/>
+    <rect x="0" y="0" width="220" height="20" fill="none" stroke="#333"/>
+    <text x="6" y="14" font-size="8" fill="#333">StudentHub</text>
+    <line x1="99" y1="0" x2="99" y2="20" stroke="#bbb"/>
+    <text x="103" y="14" font-size="6" fill="#888">Home Courses Notices Profile</text><text x="14" y="34" font-size="8" font-weight="bold">Notices</text><rect x="14" y="44" width="192" height="34" fill="none" stroke="#999"/>
+        <text x="20" y="58" font-size="6.5" fill="#666">Notice title 1</text>
+        <text x="20" y="70" font-size="5.5" fill="#aaa">Posted: date · by role</text><rect x="14" y="84" width="192" height="34" fill="none" stroke="#999"/>
+        <text x="20" y="98" font-size="6.5" fill="#666">Notice title 2</text>
+        <text x="20" y="110" font-size="5.5" fill="#aaa">Posted: date · by role</text><rect x="14" y="124" width="192" height="34" fill="none" stroke="#999"/>
+        <text x="20" y="138" font-size="6.5" fill="#666">Notice title 3</text>
+        <text x="20" y="150" font-size="5.5" fill="#aaa">Posted: date · by role</text><rect x="14" y="164" width="192" height="34" fill="none" stroke="#999"/>
+        <text x="20" y="178" font-size="6.5" fill="#666">Notice title 4</text>
+        <text x="20" y="190" font-size="5.5" fill="#aaa">Posted: date · by role</text><rect x="14" y="204" width="192" height="34" fill="none" stroke="#999"/>
+        <text x="20" y="218" font-size="6.5" fill="#666">Notice title 5</text>
+        <text x="20" y="230" font-size="5.5" fill="#aaa">Posted: date · by role</text>
+    <line x1="0" y1="304" x2="220" y2="304" stroke="#bbb"/>
+    <text x="96" y="315" font-size="6" fill="#999">footer</text></g>
+</g>
+<g transform="translate(1060,420)">
+<text x="0" y="12" font-size="11" font-weight="bold" fill="#222">10. Profile</text>
+<g transform="translate(0,20)"><rect x="0" y="0" width="220" height="320" fill="#fff" stroke="#333" stroke-width="1.5"/>
+    <rect x="0" y="0" width="220" height="20" fill="none" stroke="#333"/>
+    <text x="6" y="14" font-size="8" fill="#333">StudentHub</text>
+    <line x1="99" y1="0" x2="99" y2="20" stroke="#bbb"/>
+    <text x="103" y="14" font-size="6" fill="#888">Home Courses Notices Profile</text><circle cx="110.0" cy="46" r="18" fill="none" stroke="#999"/>
+    <text x="96.0" y="50" font-size="6" fill="#aaa">photo</text><rect x="20" y="76" width="180" height="14" fill="none" stroke="#999"/><text x="24" y="86" font-size="6" fill="#999">Full name</text><rect x="20" y="96" width="180" height="14" fill="none" stroke="#999"/><text x="24" y="106" font-size="6" fill="#999">Student/Faculty ID</text><rect x="20" y="116" width="180" height="14" fill="none" stroke="#999"/><text x="24" y="126" font-size="6" fill="#999">Email</text><rect x="20" y="136" width="180" height="14" fill="none" stroke="#999"/><text x="24" y="146" font-size="6" fill="#999">Department</text><rect x="20" y="156" width="180" height="14" fill="none" stroke="#999"/><text x="24" y="166" font-size="6" fill="#999">Phone</text><rect x="20" y="184" width="60" height="16" fill="none" stroke="#333"/><text x="30" y="195" font-size="6.5">Save</text>
+    <line x1="0" y1="304" x2="220" y2="304" stroke="#bbb"/>
+    <text x="96" y="315" font-size="6" fill="#999">footer</text></g>
+</g>
+</svg>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Dashboard | StudentHub Portal</title>
+  <!-- All pages share ONE external stylesheet -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body id="studentDashboardPage">
+  <!-- ============================================================
+       SITE HEADER — identical markup/IDs on every page.
+       #mainNav is the hook JS will use to highlight the active link
+       and to swap the Login/Logout link once real auth exists.
+  ============================================================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="site-header__inner">
+      <a href="index.html" class="brand" id="brandLink">
+        <span class="brand__mark">SH</span>
+        <span class="brand__name">StudentHub</span>
+      </a>
+      <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mainNav">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+      <nav class="site-nav" id="mainNav" aria-label="Primary navigation">
+        <a href="index.html" class="nav-link nav-link--active" data-page="home">Home</a>
+        <a href="courses.html" class="nav-link" data-page="courses">Courses</a>
+        <a href="attendance.html" class="nav-link" data-page="attendance">Attendance</a>
+        <a href="notices.html" class="nav-link" data-page="notices">Notices</a>
+        <a href="profile.html" class="nav-link" data-page="profile">Profile</a>
+        <a href="index.html" id="logoutLink" class="nav-link nav-link--auth" data-action="logout">Logout</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       MAIN: Student Dashboard (wireframe)
+       PHP HOOK: "[Name]" below should be replaced by the logged-in
+       user's name from the session (e.g. $_SESSION['full_name']).
+  ============================================================= -->
+  <main class="main-content" id="studentDashboard">
+    <section class="dashboard-welcome" id="dashboardWelcome">
+      <h1 class="dashboard-welcome__title">Welcome, <span id="userNamePlaceholder">[Name]</span></h1>
+      <p class="dashboard-welcome__role">Role: Student</p>
+    </section>
+
+    <section class="tile-grid" id="dashboardTiles" aria-label="Student quick links">
+        <a href="attendance.html" class="dashboard-tile" id="tileAttendance">
+          <h3 class="dashboard-tile__title">Attendance</h3>
+          <p class="dashboard-tile__desc">View your attendance percentage per course.</p>
+        </a>
+        <a href="assignments.html" class="dashboard-tile" id="tileAssignments">
+          <h3 class="dashboard-tile__title">Assignments</h3>
+          <p class="dashboard-tile__desc">Check due dates and submission status.</p>
+        </a>
+        <a href="results.html" class="dashboard-tile" id="tileResults">
+          <h3 class="dashboard-tile__title">Results</h3>
+          <p class="dashboard-tile__desc">View semester-wise grades.</p>
+        </a>
+        <a href="timetable.html" class="dashboard-tile" id="tileTimetable">
+          <h3 class="dashboard-tile__title">Timetable</h3>
+          <p class="dashboard-tile__desc">See your weekly class schedule.</p>
+        </a>
+        <a href="notices.html" class="dashboard-tile" id="tileNotices">
+          <h3 class="dashboard-tile__title">Notices</h3>
+          <p class="dashboard-tile__desc">Read the latest announcements.</p>
+        </a>
+        <a href="profile.html" class="dashboard-tile" id="tileProfile">
+          <h3 class="dashboard-tile__title">Profile</h3>
+          <p class="dashboard-tile__desc">View or edit your personal details.</p>
+        </a>
+    </section>
+
+    <!-- JS/PHP HOOK: #noticeListPreview items should be populated dynamically,
+         reusing the same markup pattern as notices.html -->
+    <section class="notice-panel" id="dashboardNoticePanel">
+      <h2 class="notice-panel__title">Recent Notices</h2>
+      <ul class="notice-list notice-list--compact" id="noticeListPreview">
+        <li class="notice-list__item">Mid-semester exam schedule released</li>
+        <li class="notice-list__item">Library timings extended for exam week</li>
+        <li class="notice-list__item">Guest lecture: Intro to Cloud Computing</li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       SITE FOOTER — identical markup on every page.
+  ============================================================= -->
+  <footer class="site-footer">
+    <p class="site-footer__text">&copy; <span id="currentYear">2026</span> StudentHub Portal &mdash; Web Technology Lab Project</p>
+  </footer>
+
+  <!-- PHP/JS HOOK: page-specific script goes here later, e.g.
+       <script src="../assets/js/home.js"></script> -->
+  <script src="../assets/js/script.js"></script>
+</body>
+</html>

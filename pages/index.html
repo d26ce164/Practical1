@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | StudentHub Portal</title>
+  <!-- All pages share ONE external stylesheet -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <!-- ============================================================
+       SITE HEADER — identical markup/IDs on every page.
+       #mainNav is the hook JS will use to highlight the active link
+       and to swap the Login/Logout link once real auth exists.
+  ============================================================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="site-header__inner">
+      <a href="index.html" class="brand" id="brandLink">
+        <span class="brand__mark">SH</span>
+        <span class="brand__name">StudentHub</span>
+      </a>
+      <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mainNav">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+      <nav class="site-nav" id="mainNav" aria-label="Primary navigation">
+        <a href="index.html" class="nav-link nav-link--active" data-page="home">Home</a>
+        <a href="courses.html" class="nav-link" data-page="courses">Courses</a>
+        <a href="attendance.html" class="nav-link" data-page="attendance">Attendance</a>
+        <a href="notices.html" class="nav-link" data-page="notices">Notices</a>
+        <a href="profile.html" class="nav-link" data-page="profile">Profile</a>
+        <a href="login.html" id="loginLink" class="nav-link nav-link--auth" data-page="login">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       MAIN: Home page — public landing page (wireframe #1)
+  ============================================================= -->
+  <main class="main-content" id="homeMain">
+    <section class="hero" id="hero">
+      <div class="hero__text">
+        <h1 class="hero__title">Welcome to StudentHub</h1>
+        <p class="hero__subtitle">One portal for attendance, assignments, results, and notices.</p>
+        <div class="hero__actions">
+          <a href="login.html" class="btn btn--primary" id="heroLoginBtn">Login</a>
+          <a href="register.html" class="btn btn--secondary" id="heroRegisterBtn">Register</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Feature highlights — three tiles, same visual pattern as the dashboard tiles -->
+    <section class="feature-grid" id="featureGrid" aria-label="Portal highlights">
+      <article class="feature-card" id="featureAttendance">
+        <h2 class="feature-card__title">Attendance</h2>
+        <p class="feature-card__desc">Check your attendance percentage per course, updated after every class.</p>
+      </article>
+      <article class="feature-card" id="featureAssignments">
+        <h2 class="feature-card__title">Assignments</h2>
+        <p class="feature-card__desc">See what's due, submit on time, and track review status.</p>
+      </article>
+      <article class="feature-card" id="featureNotices">
+        <h2 class="feature-card__title">Notices</h2>
+        <p class="feature-card__desc">College-wide and course-specific announcements in one feed.</p>
+      </article>
+    </section>
+
+    <!-- PHP HOOK: replace static hero image placeholder with a dynamic banner/announcement later -->
+    <section class="hero-banner" id="heroBanner">
+      <p class="hero-banner__placeholder">Campus banner / announcement image placeholder</p>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       SITE FOOTER — identical markup on every page.
+  ============================================================= -->
+  <footer class="site-footer">
+    <p class="site-footer__text">&copy; <span id="currentYear">2026</span> StudentHub Portal &mdash; Web Technology Lab Project</p>
+  </footer>
+
+  <!-- PHP/JS HOOK: page-specific script goes here later, e.g.
+       <script src="../assets/js/home.js"></script> -->
+  <script src="../assets/js/script.js"></script>
+</body>
+</html>

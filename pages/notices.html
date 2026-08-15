@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notices | StudentHub Portal</title>
+  <!-- All pages share ONE external stylesheet -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <!-- ============================================================
+       SITE HEADER — identical markup/IDs on every page.
+       #mainNav is the hook JS will use to highlight the active link
+       and to swap the Login/Logout link once real auth exists.
+  ============================================================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="site-header__inner">
+      <a href="index.html" class="brand" id="brandLink">
+        <span class="brand__mark">SH</span>
+        <span class="brand__name">StudentHub</span>
+      </a>
+      <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mainNav">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+      <nav class="site-nav" id="mainNav" aria-label="Primary navigation">
+        <a href="index.html" class="nav-link" data-page="home">Home</a>
+        <a href="courses.html" class="nav-link" data-page="courses">Courses</a>
+        <a href="attendance.html" class="nav-link" data-page="attendance">Attendance</a>
+        <a href="notices.html" class="nav-link nav-link--active" data-page="notices">Notices</a>
+        <a href="profile.html" class="nav-link" data-page="profile">Profile</a>
+        <a href="index.html" id="logoutLink" class="nav-link nav-link--auth" data-action="logout">Logout</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       MAIN: Notices page (wireframe #9)
+       #noticeList is the hook for JS/PHP to render notice cards
+       from a database table instead of the static sample below.
+  ============================================================= -->
+  <main class="main-content" id="noticesMain">
+    <h1 class="page-title">Notices</h1>
+
+    <ul class="notice-list" id="noticeList">
+      <li class="notice-card" id="notice1">
+        <h2 class="notice-card__title">Mid-semester exam schedule released</h2>
+        <p class="notice-card__meta">Posted: 2026-08-01 &middot; by Admin</p>
+      </li>
+      <li class="notice-card" id="notice2">
+        <h2 class="notice-card__title">Library timings extended for exam week</h2>
+        <p class="notice-card__meta">Posted: 2026-08-03 &middot; by Admin</p>
+      </li>
+      <li class="notice-card" id="notice3">
+        <h2 class="notice-card__title">Guest lecture: Intro to Cloud Computing</h2>
+        <p class="notice-card__meta">Posted: 2026-08-05 &middot; by Faculty</p>
+      </li>
+      <li class="notice-card" id="notice4">
+        <h2 class="notice-card__title">CS301 assignment 2 deadline extended</h2>
+        <p class="notice-card__meta">Posted: 2026-08-07 &middot; by Faculty</p>
+      </li>
+      <li class="notice-card" id="notice5">
+        <h2 class="notice-card__title">Placement drive registration open</h2>
+        <p class="notice-card__meta">Posted: 2026-08-09 &middot; by Admin</p>
+      </li>
+    </ul>
+  </main>
+
+  <!-- ============================================================
+       SITE FOOTER — identical markup on every page.
+  ============================================================= -->
+  <footer class="site-footer">
+    <p class="site-footer__text">&copy; <span id="currentYear">2026</span> StudentHub Portal &mdash; Web Technology Lab Project</p>
+  </footer>
+
+  <!-- PHP/JS HOOK: page-specific script goes here later, e.g.
+       <script src="../assets/js/notices.js"></script> -->
+  <script src="../assets/js/script.js"></script>
+</body>
+</html>

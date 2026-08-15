@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Attendance | StudentHub Portal</title>
+  <!-- All pages share ONE external stylesheet -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <!-- ============================================================
+       SITE HEADER — identical markup/IDs on every page.
+       #mainNav is the hook JS will use to highlight the active link
+       and to swap the Login/Logout link once real auth exists.
+  ============================================================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="site-header__inner">
+      <a href="index.html" class="brand" id="brandLink">
+        <span class="brand__mark">SH</span>
+        <span class="brand__name">StudentHub</span>
+      </a>
+      <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mainNav">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+      <nav class="site-nav" id="mainNav" aria-label="Primary navigation">
+        <a href="index.html" class="nav-link" data-page="home">Home</a>
+        <a href="courses.html" class="nav-link" data-page="courses">Courses</a>
+        <a href="attendance.html" class="nav-link nav-link--active" data-page="attendance">Attendance</a>
+        <a href="notices.html" class="nav-link" data-page="notices">Notices</a>
+        <a href="profile.html" class="nav-link" data-page="profile">Profile</a>
+        <a href="index.html" id="logoutLink" class="nav-link nav-link--auth" data-action="logout">Logout</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       MAIN: Attendance page (wireframe #8)
+       #attendanceTableBody is the hook for JS/PHP to insert real
+       rows (fetched via AJAX or rendered server-side with PHP).
+  ============================================================= -->
+  <main class="main-content" id="attendanceMain">
+    <h1 class="page-title">Attendance &mdash; <span id="courseCodeLabel">CS301</span></h1>
+
+    <table class="attendance-table" id="attendanceTable">
+      <thead>
+        <tr>
+          <th scope="col">Date</th>
+          <th scope="col">Status</th>
+        </tr>
+      </thead>
+      <!-- PHP HOOK: loop attendance records here, e.g.
+           <?php foreach ($records as $r): ?> <tr>...</tr> <?php endforeach; ?> -->
+      <tbody id="attendanceTableBody">
+        <tr class="attendance-table__row">
+          <td>2026-08-03</td>
+          <td class="status status--present">Present</td>
+        </tr>
+        <tr class="attendance-table__row">
+          <td>2026-08-05</td>
+          <td class="status status--present">Present</td>
+        </tr>
+        <tr class="attendance-table__row">
+          <td>2026-08-07</td>
+          <td class="status status--absent">Absent</td>
+        </tr>
+        <tr class="attendance-table__row">
+          <td>2026-08-10</td>
+          <td class="status status--present">Present</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- JS/PHP HOOK: #attendancePercentValue should be calculated from the
+         records above (present / total * 100) instead of hardcoded -->
+    <section class="attendance-summary" id="attendanceSummary">
+      <p class="attendance-summary__text">Overall: <span id="attendancePercentValue">92%</span> present</p>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       SITE FOOTER — identical markup on every page.
+  ============================================================= -->
+  <footer class="site-footer">
+    <p class="site-footer__text">&copy; <span id="currentYear">2026</span> StudentHub Portal &mdash; Web Technology Lab Project</p>
+  </footer>
+
+  <!-- PHP/JS HOOK: page-specific script goes here later, e.g.
+       <script src="../assets/js/attendance.js"></script> -->
+  <script src="../assets/js/script.js"></script>
+</body>
+</html>

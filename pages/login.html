@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | StudentHub Portal</title>
+  <!-- All pages share ONE external stylesheet -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <!-- ============================================================
+       SITE HEADER — identical markup/IDs on every page.
+       #mainNav is the hook JS will use to highlight the active link
+       and to swap the Login/Logout link once real auth exists.
+  ============================================================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="site-header__inner">
+      <a href="index.html" class="brand" id="brandLink">
+        <span class="brand__mark">SH</span>
+        <span class="brand__name">StudentHub</span>
+      </a>
+      <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mainNav">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+      <nav class="site-nav" id="mainNav" aria-label="Primary navigation">
+        <a href="index.html" class="nav-link" data-page="home">Home</a>
+        <a href="courses.html" class="nav-link" data-page="courses">Courses</a>
+        <a href="attendance.html" class="nav-link" data-page="attendance">Attendance</a>
+        <a href="notices.html" class="nav-link" data-page="notices">Notices</a>
+        <a href="profile.html" class="nav-link" data-page="profile">Profile</a>
+        <a href="login.html" id="loginLink" class="nav-link nav-link--auth" data-page="login">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       MAIN: Login page (wireframe #2)
+       #loginForm posts to login.php (to be built later).
+       Role buttons (#roleStudentBtn etc.) set the hidden #roleInput
+       value via JS before the real backend exists.
+  ============================================================= -->
+  <main class="main-content main-content--centered" id="loginMain">
+    <div class="auth-card" id="loginCard">
+      <h1 class="auth-card__title">Login</h1>
+
+      <div class="role-selector" id="roleSelector" role="group" aria-label="Select account role">
+        <span class="role-selector__label">Login as</span>
+        <div class="role-selector__options">
+          <button type="button" class="role-btn" id="roleStudentBtn" data-role="student">Student</button>
+          <button type="button" class="role-btn" id="roleFacultyBtn" data-role="faculty">Faculty</button>
+          <button type="button" class="role-btn" id="roleAdminBtn" data-role="admin">Admin</button>
+        </div>
+      </div>
+
+      <!-- PHP HOOK: action="login.php" method="POST" once the backend exists -->
+      <form class="auth-form" id="loginForm" action="login.php" method="POST" novalidate>
+        <input type="hidden" name="role" id="roleInput" value="student">
+
+        <div class="form-group">
+          <label class="form-label" for="loginEmail">Email</label>
+          <input class="form-input" type="email" id="loginEmail" name="email" placeholder="you@college.edu" required>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="loginPassword">Password</label>
+          <input class="form-input" type="password" id="loginPassword" name="password" placeholder="&#8226;&#8226;&#8226;&#8226;&#8226;&#8226;&#8226;&#8226;" required>
+        </div>
+
+        <!-- JS HOOK: #loginError is hidden by default; show it on failed login -->
+        <p class="form-error" id="loginError" hidden>Invalid email or password.</p>
+
+        <button type="submit" class="btn btn--primary btn--block" id="loginSubmitBtn">Sign in</button>
+      </form>
+
+      <p class="auth-card__footnote">No account? <a href="register.html" id="goToRegisterLink">Register</a></p>
+    </div>
+  </main>
+
+  <!-- ============================================================
+       SITE FOOTER — identical markup on every page.
+  ============================================================= -->
+  <footer class="site-footer">
+    <p class="site-footer__text">&copy; <span id="currentYear">2026</span> StudentHub Portal &mdash; Web Technology Lab Project</p>
+  </footer>
+
+  <!-- PHP/JS HOOK: page-specific script goes here later, e.g.
+       <script src="../assets/js/login.js"></script> -->
+  <script src="../assets/js/script.js"></script>
+</body>
+</html>

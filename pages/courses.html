@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Courses | StudentHub Portal</title>
+  <!-- All pages share ONE external stylesheet -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <!-- ============================================================
+       SITE HEADER — identical markup/IDs on every page.
+       #mainNav is the hook JS will use to highlight the active link
+       and to swap the Login/Logout link once real auth exists.
+  ============================================================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="site-header__inner">
+      <a href="index.html" class="brand" id="brandLink">
+        <span class="brand__mark">SH</span>
+        <span class="brand__name">StudentHub</span>
+      </a>
+      <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mainNav">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+      <nav class="site-nav" id="mainNav" aria-label="Primary navigation">
+        <a href="index.html" class="nav-link" data-page="home">Home</a>
+        <a href="courses.html" class="nav-link nav-link--active" data-page="courses">Courses</a>
+        <a href="attendance.html" class="nav-link" data-page="attendance">Attendance</a>
+        <a href="notices.html" class="nav-link" data-page="notices">Notices</a>
+        <a href="profile.html" class="nav-link" data-page="profile">Profile</a>
+        <a href="index.html" id="logoutLink" class="nav-link nav-link--auth" data-action="logout">Logout</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       MAIN: Courses page (wireframe #7)
+       #courseList is the hook for JS/PHP to render course cards
+       dynamically instead of the static sample below.
+  ============================================================= -->
+  <main class="main-content" id="coursesMain">
+    <h1 class="page-title">Courses</h1>
+
+    <ul class="course-list" id="courseList">
+      <li class="course-card" id="course1">
+        <h2 class="course-card__title">CS301 &mdash; Web Technology</h2>
+        <p class="course-card__meta"><span class="course-card__faculty">Prof. A. Sharma</span> &middot; <span class="course-card__credits">4 credits</span></p>
+      </li>
+      <li class="course-card" id="course2">
+        <h2 class="course-card__title">CS302 &mdash; Database Systems</h2>
+        <p class="course-card__meta"><span class="course-card__faculty">Prof. R. Iyer</span> &middot; <span class="course-card__credits">4 credits</span></p>
+      </li>
+      <li class="course-card" id="course3">
+        <h2 class="course-card__title">CS303 &mdash; Operating Systems</h2>
+        <p class="course-card__meta"><span class="course-card__faculty">Prof. K. Mehta</span> &middot; <span class="course-card__credits">3 credits</span></p>
+      </li>
+      <li class="course-card" id="course4">
+        <h2 class="course-card__title">CS304 &mdash; Computer Networks</h2>
+        <p class="course-card__meta"><span class="course-card__faculty">Prof. S. Nair</span> &middot; <span class="course-card__credits">3 credits</span></p>
+      </li>
+    </ul>
+  </main>
+
+  <!-- ============================================================
+       SITE FOOTER — identical markup on every page.
+  ============================================================= -->
+  <footer class="site-footer">
+    <p class="site-footer__text">&copy; <span id="currentYear">2026</span> StudentHub Portal &mdash; Web Technology Lab Project</p>
+  </footer>
+
+  <!-- PHP/JS HOOK: page-specific script goes here later, e.g.
+       <script src="../assets/js/courses.js"></script> -->
+  <script src="../assets/js/script.js"></script>
+</body>
+</html>
